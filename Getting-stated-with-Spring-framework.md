@@ -1,1 +1,0 @@
-So, To learn any programming language we start with Hello World program.
